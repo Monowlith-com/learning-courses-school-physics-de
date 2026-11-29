@@ -2,9 +2,9 @@
 document_id: school_physics_de:quellenverzeichnis
 series_id: school_physics_de:_index
 series_part: 153
-document_version: 0.1.2
+document_version: 0.1.3
 created: '2026-11-21'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Quellenverzeichnis – Schulphysik
 author: Stephan Kühn
 document_type: Quellenverzeichnis
@@ -209,6 +209,11 @@ Dieses Register nennt die **tatsächlich in den Lektionsentwürfen verlinkten** 
 - [US Department of Energy – Deuterium–Tritium Fusion Fuel](https://www.energy.gov/science/doe-explainsdeuterium-tritium-fusion-fuel) · Fusionsreaktion D–T zu Helium und Neutron; Stand des Entwicklungsprojekts · Zuletzt abgerufen: 2026-11-21 · Inhaltlich geprüft: 2026-11-21 · [M12-L5](30-M12-L05.md)
 - [US Department of Energy – Fission and Fusion: What is the Difference?](https://www.energy.gov/ne/articles/fission-and-fusion-what-difference) · Spaltung, freigesetzte Neutronen, Kettenreaktion und technische Stromerzeugung · Zuletzt abgerufen: 2026-11-21 · Inhaltlich geprüft: 2026-11-21 · [M12-L5](30-M12-L05.md)
 - [WHO – Ionizing radiation: Questions and Answers](https://www.who.int/news-room/questions-and-answers/item/radiation-ionizing-radiation) · Biologische Wirkungen, Dosis, externe Exposition und Kontamination; rechtfertigende medizinische Anwendung · Zuletzt abgerufen: 2026-11-21 · Inhaltlich geprüft: 2026-11-21 · [M12-L4](30-M12-L04.md), [M12-L6](30-M12-L06.md)
+
+- [OpenStax – Physics, 1.1 Physics: Definitions and Applications](https://openstax.org/books/physics/pages/1-1-physics-definitions-and-applications) · Gegenstand, klassische und moderne Physik, Anwendungen und Nachbardisziplinen · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [OpenStax – Physics, Chapter 4 Introduction](https://openstax.org/books/physics/pages/4-introduction) · Galilei, Kepler und Newton; Bewegung auf Erde und im Weltall · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [LIGO Lab / Caltech – Detection](https://www.ligo.caltech.edu/detection) · Erster direkter Gravitationswellennachweis 2015 · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [LIGO Lab / Caltech – Timeline](https://www.ligo.caltech.edu/page/timeline) · Laserinterferometrie, Störquellen und Beobachtungskampagnen · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
 
 ## Abgrenzung {#S3}
 
